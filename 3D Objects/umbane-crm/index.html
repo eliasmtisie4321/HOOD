@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Umbane Innovation | Under Production</title>
+<style>
+  :root {
+    --bg: #0f0b1d;
+    --text: #ffffff;
+    --accent: #8b5cf6;
+    --muted: #8b86a0;
+    --track: #29233f;
+    color-scheme: dark;
+  }
+  @media (prefers-color-scheme: light) {
+    :root:not([data-theme="dark"]) {
+      --bg: #f6f4fc; --text: #1a1030; --accent: #6d28d9; --muted: #6b6482; --track: #ddd6f0;
+      color-scheme: light;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+    text-align: center;
+  }
+
+  h1 {
+    margin: 0;
+    font-weight: 900;
+    line-height: 0.95;
+    letter-spacing: -0.03em;
+    font-size: clamp(3rem, 13vw, 11rem);
+  }
+  h1 .brand { display: block; }
+  h1 .status { display: block; color: var(--accent); }
+
+  .bar {
+    width: min(520px, 80vw);
+    height: 8px;
+    margin-top: clamp(28px, 5vw, 56px);
+    border-radius: 999px;
+    background: var(--track);
+    overflow: hidden;
+  }
+  .bar span {
+    display: block;
+    width: 40%;
+    height: 100%;
+    border-radius: inherit;
+    background: var(--accent);
+    animation: slide 2.4s ease-in-out infinite;
+  }
+  @keyframes slide {
+    0%   { transform: translateX(-100%); }
+    100% { transform: translateX(250%); }
+  }
+
+  p {
+    margin: 20px 0 0;
+    font-size: clamp(1rem, 2.2vw, 1.4rem);
+    color: var(--muted);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .bar span { animation: none; width: 60%; }
+  }
+</style>
+</head>
+<body>
+  <h1>
+    <span class="brand">Umbane Innovation</span>
+    <span class="status">Under Production</span>
+  </h1>
+  <img src="images/Umbane Innovations.png" alt="" srcset="">
+  <div class="bar" aria-hidden="true"><span></span></div>
+  <p>Something new is being built. Check back soon.</p>
+</body>
+</html>
